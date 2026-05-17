@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "967931935364",
+    "project_id": "taked-fe5c7",
+    "storage_bucket": "taked-fe5c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:967931935364:android:fbd22ebe8ece6d5eb4a0d1",
+        "android_client_info": {
+          "package_name": "com.example.takad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMuHEtJBd8yp991-_3HrKL9FTuhmQHwYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
